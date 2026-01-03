@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "glad.h": "c",
+        "sdl.h": "c",
+        "iosfwd": "cpp",
+        "sdl_main.h": "c"
+    }
+}
